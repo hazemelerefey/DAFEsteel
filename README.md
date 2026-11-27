@@ -28,7 +28,7 @@
 
 ## 🔬 Overview
 
-**DAFEsteel** is a novel real-time defect detection system purpose-built for **hot-rolled flat steel sheet production lines**. It introduces the **DAFEGate** (Defect-Aware Feature Enhancement Gate) module — a lightweight, plug-in backbone enhancement for YOLOv11n that explicitly addresses the core challenge of industrial steel inspection: the **morphological duality** between two fundamentally different defect categories.
+**DAFEsteel** is a novel real-time defect detection system purpose-built for **hot-rolled flat steel sheet production lines**. It introduces the **DAFEGate** (Defect-Aware Feature Enhancement Gate) module | a lightweight, plug-in backbone enhancement for YOLOv11n that explicitly addresses the core challenge of industrial steel inspection: the **morphological duality** between two fundamentally different defect categories.
 
 > Steel surface defects in hot-rolled flat production split into two visual families that require entirely different detection strategies:
 > - **Linear defects** (*Crazing, Scratches*): High spatial-frequency thin cracks detectable by **Sobel edge features**
@@ -40,7 +40,7 @@ Standard convolutions apply the same generic filters uniformly to both. **DAFEGa
 
 ## ✨ Key Results
 
-Evaluated on the **NEU-DET benchmark** (6-class hot-rolled steel surface defect dataset, 1,800 images) under a rigorous clean **70/20/10 split protocol** — no data leakage, no cross-dataset augmentation.
+Evaluated on the **NEU-DET benchmark** (6-class hot-rolled steel surface defect dataset, 1,800 images) under a rigorous clean **70/20/10 split protocol** | no data leakage, no cross-dataset augmentation.
 
 | Metric | Baseline (YOLOv11n) | **DAFEGate-YOLO** | Δ |
 |:---|:---:|:---:|:---:|
@@ -50,19 +50,19 @@ Evaluated on the **NEU-DET benchmark** (6-class hot-rolled steel surface defect 
 | **Crazing AP** | 43.6% | **49.1%** | **+5.5pp** |
 | **Pitted Surface AP** | 79.3% | **85.0%** | **+5.7pp** |
 | **Parameters** | 2.59M | **2.69M** | **+3.7%** |
-| **Inference Speed** | — | **145 FPS** | Real-time ✅ |
+| **Inference Speed** | n/a | **145 FPS** | Real-time ✅ |
 
-> **Crazing** — the hardest defect class (thin sub-pixel cracks at 200×200px native resolution) — improved by **+5.5pp**, directly validating the Sobel-initialized edge branch hypothesis.
+> **Crazing** | the hardest defect class (thin sub-pixel cracks at 200×200px native resolution) | improved by **+5.5pp**, directly validating the Sobel-initialized edge branch hypothesis.
 
 ### Comparison with State-of-the-Art (Fair Protocol Only)
 
 | Model | Base | mAP@0.5 | mAP@0.5:0.95 | Params | FPS |
 |:---|:---|:---:|:---:|:---:|:---:|
 | ASFRW-YOLO | YOLOv5s | 83.2% | 46.4% | 6.20M | ~125 |
-| YOLO-LSDI | YOLOv11n | 83.0% | — | 2.70M | 162.1 |
-| EFEN-YOLOv8 | YOLOv8n | 80.4% | — | — | — |
-| MSFE-YOLO | YOLOv11s | 79.8% | — | 11.69M | 89.3 |
-| ELS-YOLO | YOLOv11n | 79.5% | 43.2% | 2.36M | — |
+| YOLO-LSDI | YOLOv11n | 83.0% | n/a | 2.70M | 162.1 |
+| EFEN-YOLOv8 | YOLOv8n | 80.4% | n/a | n/a | n/a |
+| MSFE-YOLO | YOLOv11s | 79.8% | n/a | 11.69M | 89.3 |
+| ELS-YOLO | YOLOv11n | 79.5% | 43.2% | 2.36M | n/a |
 | **DAFEGate-YOLO (Ours)** | **YOLOv11n** | **81.98%** | **46.80%** | **2.69M** | **145** |
 
 > ✅ **Highest mAP@0.5:0.95** (localization precision) among all comparable models.
@@ -73,7 +73,7 @@ Evaluated on the **NEU-DET benchmark** (6-class hot-rolled steel surface defect 
 
 ## 🏗️ Architecture
 
-### Full Pipeline — Macro Architecture 
+### Full Pipeline | Macro Architecture 
 
 ![DAFEGate-YOLO Full Pipeline Macro Architecture](figures/02_Figure2a_Macro_Architecture.png)
 
@@ -81,7 +81,7 @@ Evaluated on the **NEU-DET benchmark** (6-class hot-rolled steel surface defect 
 
 ---
 
-### DAFEGate Module — Micro Architecture 
+### DAFEGate Module | Micro Architecture 
 
 ![DAFEGate v4 Internal Module Diagram](figures/03_Figure2b_DAFEGate_Micro_Architecture.png)
 
@@ -107,7 +107,7 @@ The additive residual is the decisive design choice: the skip connection **guara
 
 ### Defect Category Motivation 
 
-![Morphological Duality — Linear vs Texture Defects](figures/01a_Figure1a_Morphological_Duality.png)
+![Morphological Duality | Linear vs Texture Defects](figures/01a_Figure1a_Morphological_Duality.png)
 
 *Defect Category Motivation: Morphological duality of steel surface defects. Left: Linear defects (crazing, scratches) require edge-frequency features. Right: Surface anomalies (inclusions, pitting, scale) require texture-variance features.*
 
@@ -133,7 +133,7 @@ The additive residual is the decisive design choice: the skip connection **guara
 ## 🚀 Live Demos
 
 ### 🌐 Web Interface (Hugging Face Space)
-Try the model directly in your browser — no setup required:
+Try the model directly in your browser | no setup required:
 
 **👉 [https://huggingface.co/spaces/hazemelerefy/DAFEsteel](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)**
 
@@ -273,7 +273,7 @@ uvicorn Main:app --reload
 | Experimental Research | Mohamed Awni |
 | Supervisor | Dr. Tarek Ghoneimy |
 
-**Program:** Digilians (MCIT) — Specialized Diploma in Applied AI & Data Analytics
+**Program:** Digilians (MCIT) | Specialized Diploma in Applied AI & Data Analytics
 
 ---
 
@@ -285,7 +285,7 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for d
 
 <div align="center">
 
-**DAFEGate-YOLO** — Built by the **DAFEsteel Team** for real-world hot-rolled flat steel production inspection.
+**DAFEGate-YOLO** | Built by the **DAFEsteel Team** for real-world hot-rolled flat steel production inspection.
 
 [![HF Space](https://img.shields.io/badge/🤗_Try_it_Live-Hugging_Face-orange?style=flat-square)](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)
 [![Docker](https://img.shields.io/badge/Docker_API-hazemelerefy%2Fdigisteel--api-2496ED?style=flat-square&logo=docker)](https://hub.docker.com/r/hazemelerefy/digisteel-api)
