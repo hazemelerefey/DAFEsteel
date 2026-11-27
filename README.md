@@ -5,9 +5,9 @@
 
 <br>
 
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-orange?style=for-the-badge)](https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-orange?style=for-the-badge)](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-REST%20API-2496ED?style=for-the-badge&logo=docker)](https://hub.docker.com/r/hazemelerefy/digisteel-api)
-[![mAP@0.5](https://img.shields.io/badge/mAP%400.5-81.98%25-brightgreen?style=for-the-badge)](https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO)
+[![mAP@0.5](https://img.shields.io/badge/mAP%400.5-81.98%25-brightgreen?style=for-the-badge)](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)
 [![Params](https://img.shields.io/badge/Parameters-2.69M-blue?style=for-the-badge)]()
 [![FPS](https://img.shields.io/badge/Inference-145%20FPS-yellow?style=for-the-badge)]()
 [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
@@ -15,6 +15,12 @@
 <br>
 
 **Product:** DAFEsteel &nbsp;|&nbsp; **Team:** DAFEsteel Team &nbsp;|&nbsp; **Model:** DAFEGate-YOLO
+
+<br>
+
+<img src="figures/06c_Figure5_Comparison_scratches_103.jpg" alt="Scratch detection, stock YOLOv11n on the left and DAFEGate v4 on the right" width="760">
+
+<sub>Same test image, same scratch. Stock YOLOv11n on the left, DAFEGate v4 on the right.</sub>
 
 </div>
 
@@ -129,7 +135,7 @@ The additive residual is the decisive design choice: the skip connection **guara
 ### 🌐 Web Interface (Hugging Face Space)
 Try the model directly in your browser — no setup required:
 
-**👉 [https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO](https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO)**
+**👉 [https://huggingface.co/spaces/hazemelerefy/DAFEsteel](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)**
 
 Features:
 - Upload any hot-rolled flat steel surface image
@@ -191,7 +197,7 @@ curl -F "file=@steel_patch.jpg" http://localhost:8000/predict
 ## 📁 Repository Structure
 
 ```
-DigiSteel-YOLO/
+DAFEsteel/
 │
 ├── submission_package/               ← ⭐ Official team artifact package
 │   ├── 00_Master_Reference/          ← DAFEGate-YOLO Master Research Document
@@ -217,8 +223,8 @@ DigiSteel-YOLO/
 ## ⚙️ Local Setup
 
 ```bash
-git clone https://github.com/hazemelerefey/DigiSteel-YOLO.git
-cd DigiSteel-YOLO
+git clone https://github.com/hazemelerefey/DAFEsteel.git
+cd DAFEsteel
 python -m venv venv
 venv\Scripts\activate           # Windows
 pip install -r huggingface_space/requirements.txt
@@ -248,14 +254,14 @@ uvicorn Main:app --reload
   journal   = {arXiv preprint},
   year      = {2026},
   note      = {Supervised by Dr. Tarek Ghoneimy.
-               Code: https://github.com/hazemelerefey/DigiSteel-YOLO.
-               Demo: https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO}
+               Code: https://github.com/hazemelerefey/DAFEsteel.
+               Demo: https://huggingface.co/spaces/hazemelerefy/DAFEsteel}
 }
 ```
 
 ---
 
-## 👥 DigiSteel Team
+## 👥 DAFEsteel Team
 
 | Role | Name |
 |:---|:---|
@@ -279,9 +285,9 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for d
 
 <div align="center">
 
-**DAFEGate-YOLO** — Built by the **DigiSteel Team** for real-world hot-rolled flat steel production inspection.
+**DAFEGate-YOLO** — Built by the **DAFEsteel Team** for real-world hot-rolled flat steel production inspection.
 
-[![HF Space](https://img.shields.io/badge/🤗_Try_it_Live-Hugging_Face-orange?style=flat-square)](https://huggingface.co/spaces/hazemelerefy/DigiSteel-YOLO)
+[![HF Space](https://img.shields.io/badge/🤗_Try_it_Live-Hugging_Face-orange?style=flat-square)](https://huggingface.co/spaces/hazemelerefy/DAFEsteel)
 [![Docker](https://img.shields.io/badge/Docker_API-hazemelerefy%2Fdigisteel--api-2496ED?style=flat-square&logo=docker)](https://hub.docker.com/r/hazemelerefy/digisteel-api)
 
 </div>
